@@ -2,8 +2,8 @@ My serial project was an attempt to recreate a classic pong game with using the 
 
 I however had some trouble understanding how to do the serial communications and actually linking the Arduino with the screen, whenever I tried to do it on my computer I couldn't really get it to work, so I made the sketch with p5js and made a copy trying to apply Arduino in it.
 
-[Here is my sketch without Arduino.](https://alpha.editor.p5js.org/full/rkOFbbNR-) |
-[Here is my sketch trying with Arduino.](http://alpha.editor.p5js.org/bviri/sketches/BJJmM-v0W)
+[Here is my game without Arduino and mousePressed.](https://alpha.editor.p5js.org/full/rkOFbbNR-) The [code is here](https://alpha.editor.p5js.org/bviri/sketches/rkOFbbNR-) |
+[Here is my sketch code trying with Arduino.](http://alpha.editor.p5js.org/bviri/sketches/BJJmM-v0W)
 
 ![](https://i.imgur.com/Sv7d8Dw.jpg)
 
