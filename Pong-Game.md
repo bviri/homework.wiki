@@ -2,7 +2,7 @@ My serial project was an attempt to recreate a classic pong game with using the 
 
 I however had some trouble understanding how to do the serial communications and actually linking the Arduino with the screen.  
 
-[Here is my sketch without arduino.](https://alpha.editor.p5js.org/full/rkOFbbNR-)
+[Here is my sketch without arduino.](https://alpha.editor.p5js.org/full/rkOFbbNR-) |
 [Here is my sketch trying with arduino.](http://alpha.editor.p5js.org/bviri/sketches/BJJmM-v0W)
 
 ![](https://i.imgur.com/Sv7d8Dw.jpg)
